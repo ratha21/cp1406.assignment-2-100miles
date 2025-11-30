@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Rishan Ratha -->
+<html lang="en">
+<head>
+  <title>100SMILES Dental Care — Contact Us</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="container">
+
+  <header>
+    <a href="index.html">
+      <!-- Using dental treatment room as logo image -->
+      <img src="images/clinic-treatment-room.jpg" alt="100SMILES Dental Care">
+    </a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Our Team</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Contact info section -->
+    <section id="contact-info">
+      <h2>Book your visit — we’re here to help</h2>
+
+      <h3>Call Us:</h3>
+      <p class="tel-link"><a href="tel:+61750005599">07 5000 5599</a></p>
+
+      <h3>Fax:</h3>
+      <p>07 4567 9999</p>
+
+      <h3>Email Us:</h3>
+      <p><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+
+      <h3>Visit Us:</h3>
+      <p>33 Fantail Street, Razole, Queensland</p>
+
+      <h3>Trading Hours</h3>
+      <p>Monday – Friday: 8:30am–6:30pm<br>Saturday – Sunday: 8:30am–1:00pm</p>
+
+      <h3>Current Offers</h3>
+      <p>First visit 20% off when booked by email. Annual Dental Check-Up package 10% off until April 30.</p>
+
+      <h3>Free Dental Check-Up Event</h3>
+      <p>We are also offering a <strong>free dental check-up</strong> on Saturday, 5th July from 9:00am.</p>
+      <ul>
+        <li>Event phone: <strong>07 1327 5599</strong></li>
+        <li>Email: <a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></li>
+        <li>Event location: <strong>195 Fantail Street, Cairnville, Queensland</strong></li>
+      </ul>
+
+      <img class="round tablet-desktop" src="images/clinic-treatment-room.jpg" alt="Modern dental office in Razole">
+    </section>
+
+    <!-- Online Booking Form -->
+    <section id="booking-form">
+      <h2>Online Booking Form</h2>
+      <p>Complete the form below to request your appointment. We’ll contact you to confirm your time.</p>
+
+      <form id="booking" onsubmit="return validateBookingForm();">
+        <fieldset>
+          <legend>Patient Details</legend>
+
+          <label for="fullName">Full Name:</label>
+          <input type="text" id="fullName" name="fullName">
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone">
+        </fieldset>
+
+        <fieldset>
+          <legend>Appointment Details</legend>
+
+          <label for="appointmentType">Appointment Type:</label>
+          <select id="appointmentType" name="appointmentType">
+            <option value="">-- Please choose --</option>
+            <option value="checkup">Routine Check-Up &amp; Clean</option>
+            <option value="annual">Annual Dental Check-Up Package</option>
+            <option value="whitening">Whitening / Cosmetic</option>
+            <option value="implants">Implant Consultation</option>
+            <option value="ortho">Orthodontic Assessment (Braces/Aligners)</option>
+            <option value="emergency">Emergency Visit</option>
+          </select>
+
+          <label for="preferredDate">Preferred Date:</label>
+          <input type="date" id="preferredDate" name="preferredDate">
+
+          <label for="preferredTime">Preferred Time:</label>
+          <select id="preferredTime" name="preferredTime">
+            <option value="">-- Please choose --</option>
+            <option value="morning">Morning (8:30am–11:30am)</option>
+            <option value="afternoon">Afternoon (12:00pm–3:00pm)</option>
+            <option value="evening">Evening (3:00pm–6:30pm, Mon–Fri only)</option>
+          </select>
+
+          <p>
+            <label>
+              <input type="radio" name="patientType" value="new" checked>
+              New Patient
+            </label>
+            <label>
+              <input type="radio" name="patientType" value="existing">
+              Existing Patient
+            </label>
+          </p>
+
+          <label for="notes">Questions or Notes:</label>
+          <textarea id="notes" name="notes" rows="5" cols="35"></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Reminders</legend>
+          <label>
+            <input type="checkbox" id="reminders" name="reminders" value="yes" checked>
+            I’d like to receive appointment reminders by SMS or email.
+          </label>
+        </fieldset>
+
+        <input type="submit" id="submit" value="Submit Booking" class="btn">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Copyright 2022. All Rights Reserved.</p>
+    <p><a href="mailto:admin@100smilesdentalcare.com.au">admin@100smilesdentalcare.com.au</a></p>
+  </footer>
+
+</div>
+
+<!-- Link to JavaScript validation -->
+<script src="script.js"></script>
+</body>
+</html>
+
+
+

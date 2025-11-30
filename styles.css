@@ -1,0 +1,450 @@
+/*
+Author: Rishan Ratha
+Date: 12 October 2025
+File Name: styles.css
+*/
+
+/* ===== CSS Reset ===== */
+body, header, nav, main, footer, h1, h2, h3, p, ul, li, div, img, section, form, fieldset, legend, label, input, textarea, select {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body Styling ===== */
+body {
+  background-color: #f4fbff;       /* soft clinic blue */
+  color: #0f3554;                  /* deep dental navy for text */
+  font-family: Verdana, Arial, sans-serif;
+}
+
+/* ===== Global Layout Wrapper ===== */
+#container {
+  max-width: 1100px;
+  margin: 0 auto;                  /* centre whole page block */
+}
+
+/* ===== Header / Logo ===== */
+header img {
+  margin: 0 auto;
+  max-height: 130px;
+  width: auto;
+  display: block;
+  padding-top: 10px;
+}
+
+/* ===== Mobile Navigation (default) ===== */
+nav {
+  padding: 1%;
+  margin-bottom: 1%;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+/* base mobile nav styling */
+nav li {
+  font-size: 1.5em;
+  font-family: Verdana, Arial, sans-serif;  /* overridden by Google font below */
+  border-top: 1px solid #cde8f7;
+}
+
+nav li a {
+  display: block;
+  color: #0f3554;
+  text-align: center;
+  padding: 0.75em 1em;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #dff3ff;
+}
+
+/* ===== Main content (mobile first) ===== */
+main {
+  clear: left;
+  background-color: #ffffff;
+  color: #0f3554;
+  padding: 2%;
+  font-size: 1.1em;
+  max-width: 1100px;              /* centre main content as well */
+  margin: 0 auto;
+}
+
+/* headings */
+main h1, main h2, main h3 {
+  margin-bottom: 0.5em;
+  text-align: center;             /* centre headings on all pages */
+}
+
+/* paragraphs */
+main p {
+  margin-bottom: 0.75em;
+}
+
+/* ===== Sections general spacing ===== */
+section {
+  margin: 2em auto;
+}
+
+/* ===== Images / Hero ===== */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#hero {
+  margin: 1em 0;
+}
+
+#hero img {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  background-color: #ffffff;
+  margin: 0 auto;
+}
+
+/* ===== Mobile / Tablet-Desktop visibility ===== */
+.mobile {
+  display: block;
+}
+
+.tablet-desktop {
+  display: none;
+}
+
+/* ===== Phone “call” button ===== */
+.tel-link {
+  background-color: #ffffff;
+  padding: 0.9em;
+  margin: 1.2em auto;
+  width: 60%;
+  text-align: center;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  border: 2px solid #0b88c2;
+}
+
+.tel-link a {
+  color: #0b88c2;
+  text-decoration: none;
+  font-size: 1.6em;
+  font-weight: bold;
+  display: block;
+}
+
+.tel-link:hover {
+  background-color: #e1f5ff;
+}
+
+/* Clinic hours list */
+.hours {
+  margin-left: 10%;
+  margin-top: 0.5em;
+}
+
+/* ===== About Page Sections ===== */
+#orthodontist,
+#general-dentist,
+#hygienist,
+#receptionist {
+  margin: 1em auto;
+  max-width: 900px;               /* keep them centred and not too wide */
+}
+
+/* round images for staff / clinic photos */
+.round {
+  border-radius: 8px;
+  max-width: 560px;
+  margin: 0.5em auto;
+}
+
+/* ===== Contact Info Section ===== */
+#contact-info {
+  text-align: center;
+  max-width: 900px;
+}
+
+#contact-info a {
+  color: #0b88c2;
+  text-decoration: none;
+}
+
+#contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Call-to-Action text ===== */
+.action {
+  font-size: 1.35em;
+  color: #0b88c2;
+  font-weight: bold;
+}
+
+/* ===== Google Fonts ===== */
+/* Francois One for nav links */
+nav li {
+  font-family: 'Francois One', sans-serif;
+}
+
+/* Roboto Slab for main content */
+main {
+  font-family: 'Roboto Slab', serif;
+}
+
+/* ===== Form / Booking Styling ===== */
+
+/* Centre forms nicely on all viewports */
+form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Generic spacing for form controls */
+fieldset, input, select, textarea {
+  margin-bottom: 2%;
+  font-family: inherit;
+}
+
+/* Optional older #form wrapper */
+#form {
+  margin-top: 2%;
+  background-color: #f2f8fc;
+  padding: 2%;
+  border-radius: 8px;
+  border: 1px solid #cde8f7;
+}
+
+#form h2 {
+  text-align: center;
+  margin-bottom: 0.75em;
+}
+
+#form p {
+  text-align: center;
+}
+
+/* Default fieldset styling */
+fieldset {
+  border: 1px solid #cde8f7;
+  padding: 1em 1.25em;
+  border-radius: 6px;
+  margin-top: 1em;
+}
+
+fieldset legend {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 0 0.35em;
+}
+
+/* labels on their own line (mobile-friendly) */
+label {
+  display: block;
+  padding-top: 3%;
+}
+
+/* text inputs, email, tel, date, time, select, textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.55em;
+  border-radius: 4px;
+  border: 1px solid #aac9dd;
+  font-size: 1em;
+  font-family: 'Roboto Slab', serif;
+}
+
+/* checkbox label inline */
+fieldset label input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.4em;
+}
+
+/* submit button */
+#submit,
+.btn {
+  margin: 1em auto 0;
+  border: none;
+  display: block;
+  padding: 0.85em 2em;
+  background-color: #0b88c2;
+  font-size: 1em;
+  border-radius: 10px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+#submit:hover,
+.btn:hover {
+  background-color: #096c9b;
+}
+
+/* Specific wrapper for the booking form on contact page */
+#booking-form {
+  margin-top: 2%;
+  background-color: #f2f8fc;
+  padding: 2%;
+  border-radius: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+  padding: 1.5em 2%;
+  text-align: center;
+  color: #0f3554;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: #0b88c2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Announcements & Articles ===== */
+#announcements,
+#articles {
+  padding: 2%;
+  margin: 2% 0;
+}
+
+#announcements h2,
+#articles h2 {
+  color: #0b88c2;
+}
+
+#announcements ul,
+#articles ul {
+  margin-left: 10%;
+}
+
+#announcements li,
+#articles li {
+  margin-bottom: 0.4em;
+}
+
+/* ================================
+   Media Query: Tablet Viewport
+   (min-width: 630px)
+   ================================ */
+@media screen and (min-width: 630px) {
+
+  /* Tablet: show desktop class, hide mobile bits */
+  .tablet-desktop {
+    display: block;
+  }
+
+  .mobile {
+    display: none;
+  }
+
+  /* Tablet nav: horizontal links with dividers */
+  nav ul {
+    text-align: center;
+  }
+
+  nav li {
+    display: inline-block;
+    border-top: none;
+    border-right: 1px solid #cde8f7;
+  }
+
+  nav li:last-child {
+    border-right: none;
+  }
+
+  nav li a {
+    padding: 0.5em 0.75em;
+  }
+
+  /* About: extra breathing room */
+  #orthodontist,
+  #general-dentist,
+  #hygienist,
+  #receptionist {
+    margin: 1.5em auto;
+  }
+
+  /* form slightly narrower on tablet */
+  form {
+    width: 80%;
+    margin: 0 auto;
+  }
+}
+
+/* ================================
+   Media Query: Desktop Viewport
+   (min-width: 1015px)
+   ================================ */
+@media screen and (min-width: 1015px) {
+
+  header {
+    padding-top: 10px;
+  }
+
+  nav {
+    margin-top: 0.5em;
+  }
+
+  nav ul {
+    text-align: center;          /* centre nav links under logo on desktop */
+  }
+
+  /* keep staff sections single-column but centred using max-width from above */
+
+  /* Contact page: keep info & form stacked but centred */
+  #contact-info,
+  #booking-form {
+    display: block;
+    width: 100%;
+    margin: 1.5em auto;
+  }
+
+  /* hero image sits nicely under nav on desktop */
+  #hero img {
+    max-height: 420px;
+  }
+}
+
+/* ===== About Page: Team Intro ===== */
+#team-intro {
+  text-align: center;
+  margin: 1.5em 0;
+}
+
+#team-intro p {
+  max-width: 800px;
+  margin: 0.75em auto 0;
+}
+
+/* ===== About Page: Technology Section ===== */
+#technology {
+  margin-top: 2em;
+}
+
+#technology figure {
+  margin: 1.5em 0;
+}
+
+#technology figcaption {
+  font-size: 0.95em;
+  text-align: center;
+  margin-top: 0.5em;
+  color: #35546e;
+}
